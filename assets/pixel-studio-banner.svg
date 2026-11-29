@@ -1,0 +1,264 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="316" viewBox="0 0 860 316" shape-rendering="crispEdges" role="img" aria-label="Matheus Oliveira Animated Pixel Studio">
+  <defs>
+    <clipPath id="screenClip">
+      <rect x="314" y="122" width="212" height="94"/>
+    </clipPath>
+    <clipPath id="winClip">
+      <rect x="50" y="54" width="124" height="108"/>
+    </clipPath>
+    <style>
+      .px { font-family: 'Courier New', 'SFMono-Regular', Consolas, monospace; }
+      .scroll-code { animation: codeScroll 7.5s linear infinite; }
+      .twinkle1 { animation: blink 1.9s steps(2) infinite; }
+      .twinkle2 { animation: blink 2.5s steps(2) 0.8s infinite; }
+      .shoot { animation: shootStar 4.2s linear infinite; }
+      .bulb-a { animation: chaseA 1s steps(2) infinite; }
+      .bulb-b { animation: chaseB 1s steps(2) infinite; }
+      .neon-txt { animation: neonPulse 2.8s ease-in-out infinite; }
+      .drone { animation: patrol 9s ease-in-out infinite; }
+      .drone-bob { animation: bob 0.9s steps(2) infinite; }
+      .steam1 { animation: rise 1.8s steps(4) infinite; }
+      .steam2 { animation: rise 1.8s steps(4) 0.9s infinite; }
+      .cursor { animation: blink 0.8s steps(2) infinite; }
+      .eq1 { transform-origin: 244px 196px; animation: eqBounce 1.1s steps(4) infinite; }
+      .eq2 { transform-origin: 254px 196px; animation: eqBounce 0.85s steps(4) 0.2s infinite; }
+      .eq3 { transform-origin: 264px 196px; animation: eqBounce 1.3s steps(4) 0.4s infinite; }
+      .eq4 { transform-origin: 274px 196px; animation: eqBounce 0.95s steps(4) 0.1s infinite; }
+      .rgb1 { animation: rgbCycle 2.4s linear infinite; }
+      .rgb2 { animation: rgbCycle 2.4s linear 0.6s infinite; }
+      .rgb3 { animation: rgbCycle 2.4s linear 1.2s infinite; }
+      .led1 { animation: blink 0.9s steps(2) infinite; }
+      .led2 { animation: blink 1.3s steps(2) 0.4s infinite; }
+      .led3 { animation: blink 0.7s steps(2) 0.2s infinite; }
+      .tail { animation: tailWag 1.6s steps(2) infinite; }
+      .zzz1 { animation: zFloat 2.6s steps(4) infinite; }
+      .zzz2 { animation: zFloat 2.6s steps(4) 1.3s infinite; }
+      .bit-f1 { animation: bitFloat 3.4s steps(5) infinite; }
+      .bit-f2 { animation: bitFloat 4.1s steps(5) 1.2s infinite; }
+
+      @keyframes codeScroll { 0% { transform: translateY(0px); } 100% { transform: translateY(-98px); } }
+      @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0.15; } }
+      @keyframes shootStar {
+        0% { transform: translate(0px, 0px); opacity: 0; }
+        10% { opacity: 1; }
+        32% { transform: translate(115px, 68px); opacity: 0; }
+        100% { transform: translate(115px, 68px); opacity: 0; }
+      }
+      @keyframes chaseA { 0%, 49% { fill: #fbbf24; } 50%, 100% { fill: #38bdf8; } }
+      @keyframes chaseB { 0%, 49% { fill: #ec4899; } 50%, 100% { fill: #4ade80; } }
+      @keyframes neonPulse { 0%, 92%, 100% { opacity: 1; } 95% { opacity: 0.65; } 97% { opacity: 1; } }
+      @keyframes patrol {
+        0% { transform: translateX(0px); }
+        50% { transform: translateX(350px); }
+        100% { transform: translateX(0px); }
+      }
+      @keyframes bob { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-4px); } }
+      @keyframes rise { 0% { transform: translateY(0px); opacity: 0.85; } 100% { transform: translateY(-14px); opacity: 0; } }
+      @keyframes eqBounce {
+        0%, 100% { transform: scaleY(0.35); }
+        50% { transform: scaleY(1); }
+      }
+      @keyframes rgbCycle {
+        0% { fill: #00f5ff; }
+        33% { fill: #a855f7; }
+        66% { fill: #4ade80; }
+        100% { fill: #00f5ff; }
+      }
+      @keyframes tailWag { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-4px); } }
+      @keyframes zFloat { 0% { transform: translate(0px, 0px); opacity: 0.9; } 100% { transform: translate(10px, -18px); opacity: 0; } }
+      @keyframes bitFloat { 0% { transform: translateY(0px); opacity: 0.85; } 50% { transform: translateY(-8px); opacity: 0.35; } 100% { transform: translateY(0px); opacity: 0.85; } }
+    </style>
+  </defs>
+
+  <!-- Outer Frame -->
+  <rect x="0" y="0" width="860" height="316" fill="#0d1117"/>
+  <rect x="4" y="4" width="852" height="308" fill="#151a2e" stroke="#2a3954" stroke-width="4"/>
+
+  <!-- Wall & Floor -->
+  <rect x="8" y="8" width="844" height="238" fill="#171d33"/>
+  <!-- Subtle pixel wallpaper grid -->
+  <rect x="8" y="246" width="844" height="6" fill="#2e243a"/>
+  <rect x="8" y="252" width="844" height="56" fill="#1a1724"/>
+  <rect x="8" y="270" width="844" height="2" fill="#241f31"/>
+  <rect x="8" y="288" width="844" height="2" fill="#241f31"/>
+
+  <!-- Floating Animated Pixel Binary Bits in Background -->
+  <text class="px bit-f1" x="206" y="42" font-size="10" font-weight="700" fill="#4ade80" opacity="0.7">01</text>
+  <text class="px bit-f2" x="614" y="44" font-size="10" font-weight="700" fill="#38bdf8" opacity="0.7">10</text>
+  <text class="px bit-f1" x="562" y="132" font-size="10" font-weight="700" fill="#ec4899" opacity="0.7">+1</text>
+
+  <!-- Left Night Window with Shooting Star & Skyline -->
+  <rect x="44" y="48" width="136" height="120" fill="#2b354f"/>
+  <g clip-path="url(#winClip)">
+    <rect x="50" y="54" width="124" height="108" fill="#080d22"/>
+    <!-- Shooting Star -->
+    <g class="shoot">
+      <rect x="54" y="62" width="12" height="4" fill="#fef08a"/>
+      <rect x="46" y="58" width="8" height="2" fill="#38bdf8"/>
+      <rect x="40" y="55" width="6" height="2" fill="#8b5cf6"/>
+    </g>
+    <!-- Skyline -->
+    <rect x="50" y="138" width="22" height="24" fill="#121c38"/>
+    <rect x="72" y="124" width="28" height="38" fill="#0f1730"/>
+    <rect x="100" y="140" width="24" height="22" fill="#151f3e"/>
+    <rect x="124" y="128" width="26" height="34" fill="#0f1730"/>
+    <rect x="150" y="138" width="24" height="24" fill="#121c38"/>
+    <!-- Blinking city lights -->
+    <rect class="twinkle1" x="78" y="132" width="4" height="4" fill="#fbbf24"/>
+    <rect class="twinkle2" x="88" y="142" width="4" height="4" fill="#38bdf8"/>
+    <rect class="twinkle1" x="132" y="136" width="4" height="4" fill="#fbbf24"/>
+    <rect class="twinkle2" x="140" y="146" width="4" height="4" fill="#ec4899"/>
+    <!-- Pixel Moon -->
+    <rect x="144" y="66" width="16" height="16" fill="#fef08a"/>
+    <rect x="152" y="66" width="8" height="10" fill="#080d22"/>
+    <!-- Twinkling Stars -->
+    <rect class="twinkle1" x="66" y="70" width="4" height="4" fill="#ffffff"/>
+    <rect class="twinkle2" x="104" y="78" width="4" height="4" fill="#7dd3fc"/>
+    <rect class="twinkle1" x="84" y="98" width="4" height="4" fill="#fde047"/>
+    <rect class="twinkle2" x="122" y="94" width="4" height="4" fill="#f9a8d4"/>
+  </g>
+  <rect x="110" y="54" width="4" height="108" fill="#2b354f"/>
+  <rect x="50" y="108" width="124" height="4" fill="#2b354f"/>
+  <rect x="38" y="168" width="148" height="8" fill="#3b4766"/>
+
+  <!-- Flashy Chasing-Bulb Neon Marquee Sign -->
+  <rect x="256" y="24" width="348" height="48" fill="#090d18" stroke="#38bdf8" stroke-width="4"/>
+  <rect x="264" y="32" width="332" height="32" fill="#0f172a"/>
+  <!-- Chasing arcade bulbs top & bottom -->
+  <rect class="bulb-a" x="260" y="24" width="6" height="4"/><rect class="bulb-b" x="284" y="24" width="6" height="4"/>
+  <rect class="bulb-a" x="308" y="24" width="6" height="4"/><rect class="bulb-b" x="332" y="24" width="6" height="4"/>
+  <rect class="bulb-a" x="356" y="24" width="6" height="4"/><rect class="bulb-b" x="380" y="24" width="6" height="4"/>
+  <rect class="bulb-a" x="404" y="24" width="6" height="4"/><rect class="bulb-b" x="428" y="24" width="6" height="4"/>
+  <rect class="bulb-a" x="452" y="24" width="6" height="4"/><rect class="bulb-b" x="476" y="24" width="6" height="4"/>
+  <rect class="bulb-a" x="500" y="24" width="6" height="4"/><rect class="bulb-b" x="524" y="24" width="6" height="4"/>
+  <rect class="bulb-a" x="548" y="24" width="6" height="4"/><rect class="bulb-b" x="572" y="24" width="6" height="4"/>
+  <rect class="bulb-a" x="594" y="24" width="6" height="4"/>
+
+  <rect class="bulb-b" x="260" y="68" width="6" height="4"/><rect class="bulb-a" x="284" y="68" width="6" height="4"/>
+  <rect class="bulb-b" x="308" y="68" width="6" height="4"/><rect class="bulb-a" x="332" y="68" width="6" height="4"/>
+  <rect class="bulb-b" x="356" y="68" width="6" height="4"/><rect class="bulb-a" x="380" y="68" width="6" height="4"/>
+  <rect class="bulb-b" x="404" y="68" width="6" height="4"/><rect class="bulb-a" x="428" y="68" width="6" height="4"/>
+  <rect class="bulb-b" x="452" y="68" width="6" height="4"/><rect class="bulb-a" x="476" y="68" width="6" height="4"/>
+  <rect class="bulb-b" x="500" y="68" width="6" height="4"/><rect class="bulb-a" x="524" y="68" width="6" height="4"/>
+  <rect class="bulb-b" x="548" y="68" width="6" height="4"/><rect class="bulb-a" x="572" y="68" width="6" height="4"/>
+  <rect class="bulb-b" x="594" y="68" width="6" height="4"/>
+
+  <text class="px neon-txt" x="430" y="55" text-anchor="middle" font-size="22" font-weight="700" fill="#fbbf24" letter-spacing="3">MATHEUS OLIVEIRA</text>
+
+  <!-- Patrolling 8-Bit Pixel Drone / Space Invader -->
+  <g class="drone">
+    <g class="drone-bob">
+      <rect x="240" y="88" width="4" height="4" fill="#00f5ff"/>
+      <rect x="256" y="88" width="4" height="4" fill="#00f5ff"/>
+      <rect x="236" y="92" width="28" height="8" fill="#a855f7"/>
+      <rect x="242" y="94" width="4" height="4" fill="#fef08a"/>
+      <rect x="254" y="94" width="4" height="4" fill="#fef08a"/>
+      <rect x="232" y="96" width="4" height="6" fill="#ec4899"/>
+      <rect x="264" y="96" width="4" height="6" fill="#ec4899"/>
+    </g>
+  </g>
+
+  <!-- Right Wall Bookshelf (Language Books + Blinking HomeLab Mini-Server) -->
+  <!-- Shelf 1 -->
+  <rect x="652" y="78" width="160" height="8" fill="#7c4a2d"/>
+  <rect x="656" y="86" width="152" height="4" fill="#4a2b18"/>
+  <rect x="664" y="46" width="16" height="32" fill="#facc15"/><rect x="668" y="50" width="8" height="4" fill="#854d0e"/>
+  <rect x="682" y="42" width="18" height="36" fill="#38bdf8"/><rect x="686" y="48" width="10" height="4" fill="#075985"/>
+  <rect x="702" y="48" width="14" height="30" fill="#a855f7"/><rect x="706" y="52" width="6" height="4" fill="#581c87"/>
+  <rect x="718" y="50" width="14" height="28" fill="#f97316"/><rect x="722" y="54" width="6" height="4" fill="#7c2d12"/>
+  <rect x="734" y="44" width="16" height="34" fill="#4ade80"/><rect x="738" y="50" width="8" height="4" fill="#14532d"/>
+  <!-- Pixel plant -->
+  <rect x="774" y="62" width="20" height="16" fill="#b45309"/>
+  <rect x="778" y="50" width="12" height="12" fill="#22c55e"/>
+  <rect x="774" y="54" width="4" height="8" fill="#16a34a"/>
+  <rect x="790" y="52" width="4" height="8" fill="#16a34a"/>
+
+  <!-- Shelf 2: Animated Blinking HomeLab Server Stack -->
+  <rect x="652" y="144" width="160" height="8" fill="#7c4a2d"/>
+  <rect x="656" y="152" width="152" height="4" fill="#4a2b18"/>
+  <rect x="664" y="114" width="54" height="30" fill="#1e293b" stroke="#334155" stroke-width="2"/>
+  <rect class="led1" x="670" y="120" width="6" height="4" fill="#4ade80"/>
+  <rect class="led2" x="680" y="120" width="6" height="4" fill="#38bdf8"/>
+  <rect class="led3" x="690" y="120" width="6" height="4" fill="#fbbf24"/>
+  <rect x="670" y="130" width="40" height="4" fill="#334155"/>
+  <rect class="led2" x="670" y="136" width="6" height="4" fill="#4ade80"/>
+  <rect class="led1" x="680" y="136" width="6" height="4" fill="#ec4899"/>
+  <!-- Extra books / shield trophy -->
+  <rect x="734" y="116" width="14" height="28" fill="#ec4899"/>
+  <rect x="750" y="120" width="14" height="24" fill="#06b6d4"/>
+  <rect x="768" y="116" width="24" height="28" fill="#fbbf24"/>
+  <rect x="774" y="122" width="12" height="12" fill="#0f172a"/>
+  <rect x="778" y="126" width="4" height="4" fill="#4ade80"/>
+
+  <!-- Desk Top & Legs -->
+  <rect x="190" y="230" width="480" height="14" fill="#8b5434"/>
+  <rect x="190" y="244" width="480" height="6" fill="#5c351e"/>
+  <rect x="206" y="250" width="16" height="48" fill="#4a2b18"/>
+  <rect x="638" y="250" width="16" height="48" fill="#4a2b18"/>
+
+  <!-- Left Side Mini-Monitor (Animated Telemetry / Security Equalizer) -->
+  <rect x="228" y="156" width="64" height="58" fill="#243044"/>
+  <rect x="232" y="160" width="56" height="46" fill="#070b14"/>
+  <rect x="252" y="214" width="16" height="16" fill="#334155"/>
+  <text x="236" y="170" class="px" font-size="7.5" font-weight="700" fill="#4ade80">SEC+ OK</text>
+  <rect class="eq1" x="240" y="176" width="6" height="24" fill="#00f5ff"/>
+  <rect class="eq2" x="250" y="176" width="6" height="24" fill="#4ade80"/>
+  <rect class="eq3" x="260" y="176" width="6" height="24" fill="#fbbf24"/>
+  <rect class="eq4" x="270" y="176" width="6" height="24" fill="#ec4899"/>
+
+  <!-- Main Wide Monitor -->
+  <rect x="304" y="112" width="232" height="114" fill="#243044"/>
+  <rect x="310" y="118" width="220" height="102" fill="#070b14"/>
+  <rect x="394" y="226" width="52" height="6" fill="#475569"/>
+  <rect class="led1" x="524" y="221" width="4" height="3" fill="#4ade80"/>
+
+  <!-- Animated Scrolling Commits -->
+  <g clip-path="url(#screenClip)" class="px" font-size="9.2">
+    <g class="scroll-code">
+      <text x="318" y="134" fill="#4ade80">$ git log --oneline</text>
+      <text x="318" y="148" fill="#fbbf24">a4f2c1b</text><text x="364" y="148" fill="#e2e8f0">feat: VLP dark mode</text>
+      <text x="318" y="162" fill="#38bdf8">9d81e04</text><text x="364" y="162" fill="#cbd5e1">build: XML/ZIP pack</text>
+      <text x="318" y="176" fill="#a855f7">7c12a90</text><text x="364" y="176" fill="#e2e8f0">feat: 3D lab scene</text>
+      <text x="318" y="190" fill="#ec4899">5e09b22</text><text x="364" y="190" fill="#cbd5e1">sec: STIG &amp; RMF pass</text>
+      <text x="318" y="204" fill="#4ade80">3b44f11</text><text x="364" y="204" fill="#e2e8f0">ops: OpenShift lab</text>
+      <text x="318" y="218" fill="#fbbf24">1f88c30</text><text x="364" y="218" fill="#cbd5e1">chore: docker stack</text>
+      <!-- Repeat for seamless loop -->
+      <text x="318" y="232" fill="#4ade80">$ git log --oneline</text>
+      <text x="318" y="246" fill="#fbbf24">a4f2c1b</text><text x="364" y="246" fill="#e2e8f0">feat: VLP dark mode</text>
+      <text x="318" y="260" fill="#38bdf8">9d81e04</text><text x="364" y="260" fill="#cbd5e1">build: XML/ZIP pack</text>
+      <text x="318" y="274" fill="#a855f7">7c12a90</text><text x="364" y="274" fill="#e2e8f0">feat: 3D lab scene</text>
+      <text x="318" y="288" fill="#ec4899">5e09b22</text><text x="364" y="288" fill="#cbd5e1">sec: STIG &amp; RMF pass</text>
+    </g>
+    <rect class="cursor" x="514" y="204" width="6" height="9" fill="#4ade80"/>
+  </g>
+
+  <!-- RGB Mechanical Keyboard -->
+  <rect x="362" y="226" width="116" height="6" fill="#1e293b"/>
+  <rect class="rgb1" x="364" y="232" width="36" height="3"/>
+  <rect class="rgb2" x="400" y="232" width="40" height="3"/>
+  <rect class="rgb3" x="440" y="232" width="36" height="3"/>
+
+  <!-- Steaming Coffee Mug -->
+  <rect x="578" y="212" width="16" height="18" fill="#e2e8f0"/>
+  <rect x="594" y="216" width="6" height="10" fill="#cbd5e1"/>
+  <rect x="582" y="216" width="8" height="4" fill="#92400e"/>
+  <rect class="steam1" x="582" y="202" width="3" height="6" fill="#cbd5e1"/>
+  <rect class="steam2" x="588" y="198" width="3" height="6" fill="#94a3b8"/>
+
+  <!-- Cozy Rug & Animated Sleeping Pixel Cat with Wagging Tail + Floating Zzz -->
+  <rect x="504" y="274" width="114" height="22" fill="#2e223d"/>
+  <rect x="510" y="278" width="102" height="14" fill="#3b2b50"/>
+  <rect x="542" y="266" width="32" height="16" fill="#f97316"/>
+  <rect x="538" y="270" width="8" height="12" fill="#ea580c"/>
+  <rect x="568" y="260" width="14" height="14" fill="#fb923c"/>
+  <rect x="568" y="256" width="4" height="4" fill="#f97316"/>
+  <rect x="578" y="256" width="4" height="4" fill="#f97316"/>
+  <rect x="571" y="266" width="3" height="2" fill="#1e293b"/>
+  <rect x="577" y="266" width="3" height="2" fill="#1e293b"/>
+  <rect class="tail" x="528" y="276" width="12" height="4" fill="#fb923c"/>
+  <text class="px zzz1" x="584" y="254" font-size="9" font-weight="700" fill="#7dd3fc">z</text>
+  <text class="px zzz2" x="592" y="246" font-size="11" font-weight="700" fill="#c4b5fd">Z</text>
+
+  <!-- Corner Tag -->
+  <text x="836" y="298" text-anchor="end" class="px" font-size="10" fill="#64748b">PIXEL STUDIO · @BalbyyO · USMC</text>
+</svg>

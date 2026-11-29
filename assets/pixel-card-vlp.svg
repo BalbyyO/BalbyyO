@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="136" viewBox="0 0 420 136" shape-rendering="crispEdges" role="img" aria-label="VLP-manual-generator">
+  <defs>
+    <style>
+      .px { font-family: 'Courier New', 'SFMono-Regular', Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .pblink { animation: blink 1.2s steps(2) infinite; }
+      .pblink2 { animation: blink 1.6s steps(2) 0.5s infinite; }
+      .pbob { animation: bob 1.8s steps(2) infinite; }
+      @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0.2; } }
+      @keyframes bob { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-3px); } }
+    </style>
+  </defs>
+  <rect x="2" y="2" width="416" height="132" fill="#0d1117" stroke="#243044" stroke-width="2.5"/>
+  <rect x="16" y="18" width="64" height="64" fill="#121926" stroke="#facc15" stroke-width="2"/>
+  
+  <g class="pbob">
+    <rect x="30" y="28" width="36" height="44" fill="#facc15"/>
+    <rect x="36" y="36" width="24" height="4" fill="#1e293b"/>
+    <rect x="36" y="44" width="18" height="4" fill="#1e293b"/>
+    <rect x="36" y="52" width="22" height="4" fill="#1e293b"/>
+    <rect class="pblink" x="52" y="56" width="10" height="10" fill="#00f5ff"/>
+  </g>
+
+  <text x="96" y="34" class="px" font-size="15.5" font-weight="700" fill="#facc15">VLP-manual-generator</text>
+  <text x="96" y="56" class="sans" font-size="11.5" fill="#cbd5e1">Air-gapped HTML5 manual formatter &amp; XML/ZIP</text>
+  <text x="96" y="74" class="sans" font-size="11.5" fill="#94a3b8">builder for VMware Lab Platform (VLP).</text>
+  <line x1="16" y1="98" x2="404" y2="98" stroke="#1e293b" stroke-width="2"/>
+  <text x="16" y="119" class="px" font-size="11.5" font-weight="700" fill="#fbbf24">★ 5</text>
+  <rect class="pblink" x="276" y="110" width="8" height="8" fill="#facc15"/>
+  <text x="292" y="119" class="px" font-size="11.5" fill="#e2e8f0">JavaScript</text>
+</svg>

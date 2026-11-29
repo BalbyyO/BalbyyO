@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="136" viewBox="0 0 420 136" shape-rendering="crispEdges" role="img" aria-label="media-stack-guide">
+  <defs>
+    <style>
+      .px { font-family: 'Courier New', 'SFMono-Regular', Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .pblink { animation: blink 1.2s steps(2) infinite; }
+      .pblink2 { animation: blink 1.6s steps(2) 0.5s infinite; }
+      .pbob { animation: bob 1.8s steps(2) infinite; }
+      @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0.2; } }
+      @keyframes bob { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-3px); } }
+    </style>
+  </defs>
+  <rect x="2" y="2" width="416" height="132" fill="#0d1117" stroke="#243044" stroke-width="2.5"/>
+  <rect x="16" y="18" width="64" height="64" fill="#121926" stroke="#60a5fa" stroke-width="2"/>
+  
+  <rect x="26" y="32" width="44" height="34" fill="#60a5fa"/>
+  <rect x="32" y="38" width="32" height="22" fill="#0f172a"/>
+  <polygon class="pblink" points="44,43 44,55 54,49" fill="#fbbf24"/>
+
+  <text x="96" y="34" class="px" font-size="15.5" font-weight="700" fill="#60a5fa">media-stack-guide</text>
+  <text x="96" y="56" class="sans" font-size="11.5" fill="#cbd5e1">Beginner-friendly Docker Compose stack for</text>
+  <text x="96" y="74" class="sans" font-size="11.5" fill="#94a3b8">Jellyfin, Radarr, Sonarr, Prowlarr &amp; VPN.</text>
+  <line x1="16" y1="98" x2="404" y2="98" stroke="#1e293b" stroke-width="2"/>
+  <text x="16" y="119" class="px" font-size="11.5" font-weight="700" fill="#fbbf24">MIT</text>
+  <rect class="pblink" x="276" y="110" width="8" height="8" fill="#60a5fa"/>
+  <text x="292" y="119" class="px" font-size="11.5" fill="#e2e8f0">Docker</text>
+</svg>
