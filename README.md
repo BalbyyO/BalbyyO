@@ -57,12 +57,6 @@
 
 <br/><br/>
 
-<a href="https://github.com/BalbyyO">
-  <img src="https://ghchart.rshah.org/4ade80/BalbyyO" alt="BalbyyO Contribution Chart" width="85%"/>
-</a>
-
-<br/><br/>
-
 <sub>Pixel Studio — Matheus Oliveira (@BalbyyO)</sub>
 
 </div>
