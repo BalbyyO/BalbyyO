@@ -52,10 +52,13 @@
 ### `> ACTIVITY`
 
 <a href="https://github.com/BalbyyO">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=BalbyyO&theme=radical&background=0d1117&border=243044&ring=4ade80&fire=fbbf24&currStreakLabel=4ade80&sideLabels=94a3b8&dates=64748b" alt="GitHub Streak" width="49%"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=BalbyyO&theme=radical&background=0d1117&border=243044&ring=4ade80&fire=fbbf24&currStreakLabel=4ade80&sideLabels=94a3b8&dates=64748b" alt="GitHub Streak" width="65%"/>
 </a>
+
+<br/><br/>
+
 <a href="https://github.com/BalbyyO">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=BalbyyO&bg_color=0d1117&color=4ade80&line=4ade80&point=fbbf24&area=true&area_color=166534&hide_border=false&border_color=243044" alt="GitHub Activity Graph" width="49%"/>
+  <img src="https://ghchart.rshah.org/4ade80/BalbyyO" alt="BalbyyO Contribution Chart" width="85%"/>
 </a>
 
 <br/><br/>
