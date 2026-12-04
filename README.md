@@ -40,7 +40,7 @@
       </a>
     </td>
     <td align="center" width="50%">
-      <a href="https://github.com/BalbyyO/media-stack-guide">
+      <a href="https://github.com/BalbyyO/MCCES-IT-TOOLS">
         <img src="./assets/pixel-card-media.svg" alt="media-stack-guide" width="100%"/>
       </a>
     </td>
